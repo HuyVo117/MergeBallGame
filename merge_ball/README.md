@@ -25,8 +25,10 @@ Bạn có thể tải file cài đặt trực tiếp tại đây:
 - **Physics**: Forge2D (Box2D wrapper)
 - **State Management**: Flame Component System
 
-## 📸 Ảnh chụp màn hình
-*(Bạn có thể thêm ảnh vào thư mục assets và cập nhật link ở đây)*
+## 📸 Hình ảnh
+![Một ván Merge Ball và 11 cấp bóng vẽ đúng tỉ lệ](../docs/images/merge-ball.png)
+
+Ván chơi bên trái chụp từ bản chơi thử tôi viết lại bằng TypeScript cho website cá nhân, luật giống bản gốc nhưng đồ họa đơn giản hơn. Bên phải là 11 cấp bóng, kích thước và màu lấy từ `game_config.dart`.
 
 ---
 Developed with ❤️ by [HuyVo117](https://github.com/HuyVo117)
